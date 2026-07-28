@@ -1,0 +1,47 @@
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environment & Configs
+venv/
+env/
+.venv/
+.env
+.env.*
+!.env.example
+
+# Deep Learning Models & Weights
+models/
+*.pt
+*.pth
+*.onnx
+
+# Data & Video & Caches
+*.mp4
+*.avi
+*.jpg
+*.png
+*.xlsx
+*.log
+yolo_detections_cache.json
+session_logs/
+Ultralytics/
+.ultralytics/
+classroom_yolo*_results*/
+thesis_results/
+ablation_report*.md
+
+# IDE/Editor configs
+.vscode/
+.idea/
+
+# Local agent/tooling configs
+.agents/
+.kiro/
+skills-lock.json
+
+# Streamlit local secrets
+.streamlit/secrets.toml

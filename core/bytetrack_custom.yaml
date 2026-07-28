@@ -1,0 +1,10 @@
+# ByteTrack custom config cho classroom tracking
+# Được tuỳ chỉnh để tối ưu với camera cố định góc cao, ít người di chuyển
+
+tracker_type: bytetrack
+track_high_thresh: 0.35   # Tăng lên để bớt false positive (mặc định 0.25)
+track_low_thresh: 0.10    # Giữ nguyên
+new_track_thresh: 0.35    # Tăng lên để không tạo track mới linh tinh (mặc định 0.25)
+track_buffer: 60          # Tăng lên 60 để chịu được occlusion dài hơn (mặc định 30)
+match_thresh: 0.85        # Tăng lên để khớp ID chặt hơn (mặc định 0.80)
+fuse_score: True          # Giữ nguyên
